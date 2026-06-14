@@ -1,0 +1,43 @@
+/* LOADER */
+
+#loader{
+
+position:fixed;
+top:0;
+left:0;
+
+width:100%;
+height:100vh;
+
+background:black;
+
+display:flex;
+justify-content:center;
+align-items:center;
+
+z-index:99999;
+
+}
+
+#loader h1{
+
+font-size:4rem;
+color:#f6b000;
+
+}
+
+/* PARTICLES */
+
+.particle{
+
+position:fixed;
+
+background:#f6b000;
+
+border-radius:50%;
+
+pointer-events:none;
+
+z-index:1;
+
+}

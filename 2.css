@@ -1,0 +1,123 @@
+/* COMMUNITY */
+
+.stats-grid{
+
+display:grid;
+
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+
+gap:25px;
+
+}
+
+.stat-card{
+
+background:#171717;
+
+padding:40px;
+
+border-radius:20px;
+
+text-align:center;
+
+transition:.4s;
+
+}
+
+.stat-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+0 0 30px rgba(246,176,0,.4);
+
+}
+
+.stat-card h3{
+
+font-size:3rem;
+
+color:#f6b000;
+
+margin-bottom:10px;
+
+}
+
+/* INSTAGRAM */
+
+#instagram{
+
+text-align:center;
+
+}
+
+#instagram p{
+
+margin-bottom:25px;
+
+color:#ddd;
+
+}
+
+.channel-name{
+
+display:inline-block;
+
+padding:18px 40px;
+
+border:2px solid #f6b000;
+
+border-radius:50px;
+
+color:#f6b000;
+
+font-weight:700;
+
+font-size:1.1rem;
+
+background:rgba(255,255,255,.03);
+
+backdrop-filter:blur(10px);
+
+}
+
+/* FOOTER */
+
+footer{
+
+background:#050505;
+
+padding:80px 20px;
+
+text-align:center;
+
+}
+
+footer h2{
+
+color:#f6b000;
+
+margin-bottom:20px;
+
+}
+
+.footer-line{
+
+width:120px;
+
+height:3px;
+
+background:#f6b000;
+
+margin:25px auto;
+
+}
+
+.copyright{
+
+margin-top:25px;
+
+color:#777;
+
+}
